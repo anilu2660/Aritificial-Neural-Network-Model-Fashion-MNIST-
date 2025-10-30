@@ -20,18 +20,23 @@ Optimizer: Stochastic Gradient Descent (SGD)
 Activation Functions: ReLU, Linear and Softmax
 
 🧰 Technologies Used
-Python
-Pytorch
-NumPy, Pandas
-Matplotlib, Seaborn
+
+Programming Language: Python
+
+Framework: Pytorch
+
+Libraries : Pandas , Numpy , Scikit Learn , Matplotlib 
 
 
 <img width="948" height="985" alt="download" src="https://github.com/user-attachments/assets/e1bca5b9-c147-4b80-be42-64634c39368b" />
 <img width="1536" height="1024" alt="13f4bd84-16b9-4603-b385-0d51119bf1dc" src="https://github.com/user-attachments/assets/5587ecb8-b040-42fc-9fa6-608b2f9c5c38" />
 
 📊 Results
+
 Training Accuracy :	~89%
+
 Test Accuracy :	88.65%
+
 Loss after 100 epochs : 0.06
 
 
